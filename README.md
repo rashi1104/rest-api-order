@@ -71,7 +71,7 @@
 ## 取り出し方
 
 ```bash
-git clone https://github.com/rasshii/rest-api-order.git
+git clone https://github.com/rashi1104/rest-api-order.git
 cd rest-api-order
 
 # 章の tag の一覧

@@ -10,7 +10,7 @@
 ## モックを起動する
 
 ```bash
-git clone https://github.com/rasshii/rest-api-order.git
+git clone https://github.com/rashi1104/rest-api-order.git
 cd rest-api-order
 npm ci
 npm run mock
